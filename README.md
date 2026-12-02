@@ -8,7 +8,7 @@ Everything is static. There's no build step, no server code and no outside reque
 
 ## Hosting
 
-This repo is published with GitHub Pages from the root of `main`, so every push to `main` updates the live app. The `.nojekyll` file tells Pages to serve the files exactly as they are.
+This repo is published with GitHub Pages by `.github/workflows/pages.yml`, so every push to `main` updates the live app. In the repo's Settings → Pages, Source must be set to **GitHub Actions**. The `.nojekyll` file makes sure the files are served exactly as they are, even if Pages is switched to publishing straight from a branch.
 
 To host it inside another site instead:
 
